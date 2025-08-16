@@ -1,0 +1,22 @@
+{% extends 'base.html' %}
+{% block content %}
+<h2>Informes de Avances</h2>
+<table class="table table-bordered">
+  <thead>
+    <tr>
+      <th>ID</th>
+      <th>Descripción</th>
+      <th>Avance (%)</th>
+    </tr>
+  </thead>
+  <tbody>
+    {% for a in avances %}
+    <tr>
+      <td>{{ a.id }}</td>
+      <td>{{ a.descripcion }}</td>
+      <td>{{ a.avance }}</td>
+    </tr>
+    {% endfor %}
+  </tbody>
+</table>
+{% endblock %}
